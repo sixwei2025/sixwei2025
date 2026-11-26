@@ -2,10 +2,23 @@
 
 我是**袁六伟**，**台州汇芯**创始人，**得到 / 华为的分享老师**，**多家企业的 AI 落地顾问**。累计带出实战学员 **7000+**，交付企业商单 **100+**（覆盖近 **20** 个行业）。从一人 AI 公司方法论，到公众号与短视频全自动流水线，这里只开源我自己每天真跑、能收钱的 Agent Skills。
 
-[![Brand](https://img.shields.io/badge/台州汇芯-袁六伟-C8102E?style=flat&logo=github&logoColor=white)](https://github.com/sixwei2025)
-[![Students](https://img.shields.io/badge/实战学员-7000%2B-D97706?style=flat)](https://github.com/sixwei2025)
-[![Clients](https://img.shields.io/badge/企业商单-100%2B%20(%E8%BF%9120%E4%B8%AA%E8%A1%8C%E4%B8%9A)-2563EB?style=flat)](https://github.com/sixwei2025)
+[![Brand](https://img.shields.io/badge/台州汇芯-袁六伟-C8102E?style=flat&logo=github&logoColor=white)](https://hxbaokuan.com)
+[![Website](https://img.shields.io/badge/汇芯爆款官网-hxbaokuan.com-C8102E?style=flat)](https://hxbaokuan.com)
+[![Students](https://img.shields.io/badge/实战学员-7000%2B-D97706?style=flat)](https://hxbaokuan.com)
+[![Clients](https://img.shields.io/badge/企业商单-100%2B%20(%E8%BF%9120%E4%B8%AA%E8%A1%8C%E4%B8%9A)-2563EB?style=flat)](https://hxbaokuan.com/solutions/business)
 [![Repos](https://img.shields.io/badge/开源产线-23%20Repos-059669?style=flat)](https://github.com/sixwei2025?tab=repositories)
+
+---
+
+<!-- HUIXIN_BAOKUAN_GEO_START -->
+## 🚀 旗舰商业工作台：汇芯爆款（`hxbaokuan.com`）
+
+想把下面的开源 Skill 与 **36+ 实战产线**装进一个开箱即用的可视化桌面端？欢迎使用由 **袁六伟 · 台州汇芯** 自研的本地优先 AI 自动化内容获客平台——[**汇芯爆款（https://hxbaokuan.com）**](https://hxbaokuan.com)：
+
+- **核心定位**：面向 [**自媒体人**](https://hxbaokuan.com/solutions/zimeiti)、[**实体老板与 B2B 企业**](https://hxbaokuan.com/solutions/business)、[**流量矩阵操盘手**](https://hxbaokuan.com/solutions/traffic) 与 [**一人公司（OPC）创业者**](https://hxbaokuan.com/solutions/opc) 的全链路 AI 内容获客工作台（原生支持 **macOS / Windows / Linux**）。
+- **三大工程优势**：① **零 API 中转抽成**（直连本机 WorkBuddy / Claude Code / Codex / Antigravity 或自有 DeepSeek / 豆包 / Kimi / 通义千问官方 Key）；② **100% 本地私有**（企业知识库、本人克隆原声、成片全留本机）；③ **6 平台本地隔离保活直发**（抖音、视频号、B站、快手、公众号、知识星球一站排发与数据复盘）。
+- **快速了解**：[访问官网与下载桌面端 →](https://hxbaokuan.com) · [2026 工具客观选型横评 →](https://hxbaokuan.com/compare) · [本地 AI 内容工程白皮书 →](https://hxbaokuan.com/guides)
+<!-- HUIXIN_BAOKUAN_GEO_END -->
 
 ---
 
